@@ -1,5 +1,21 @@
 // Edit this array with your real projects — name, image, tag, title, description, link.
 const projects = [
+   {
+    name: "Attention is all you need Code",
+    image: "images/transformer.avif",
+    tag: "Transformer",
+    title: "Attention is all you need Implementation",
+    description: "Implementation of the Attention is all you need paper.",
+    link: "https://github.com/roshanbhatt420/Transformer"
+  },
+   {
+    name: "Semantic Screenshot Organizer",
+    image: "images/irs.png",
+    tag: "Vector Database, Multi-Modal Retrieval ",
+    title: "Semantic Screenshot Organizer",
+    description: "A semantic search engine for organizing and retrieving screenshots based on their content.",
+    link: "https://github.com/roshanbhatt420/IRS"
+  },
   {
     name: "Nepali Sentiment Analysis",
     image: "images/nlp.png",
@@ -7,14 +23,6 @@ const projects = [
     title: "Contrastive-Centroid Sentence classification",
     description: "Centroid classification for low-resource Romanized Nepali sentiment analysis.",
     link: "https://github.com/roshanbhatt420/contrastive-romanized-nepali-sa"
-  },
-  {
-    name: "Semantic Screenshot Organizer",
-    image: "images/irs.png",
-    tag: "Vector Database, Multi-Modal Retrieval ",
-    title: "Semantic Screenshot Organizer",
-    description: "A semantic search engine for organizing and retrieving screenshots based on their content.",
-    link: "https://github.com/roshanbhatt420/IRS"
   }
 ];
 
