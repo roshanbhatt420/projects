@@ -8,6 +8,14 @@ const projects = [
     description: "Implementation of the Attention is all you need paper.",
     link: "https://github.com/roshanbhatt420/Transformer"
   },
+  {
+    name :"Adaptive Instance Normalization for Style Transfer",
+    image: "images/adin.png",
+    tag: "Style Transfer, Neural Networks",
+    title: "Adaptive Instance Normalization for Style Transfer",
+    description: "Implementation of Adaptive Instance Normalization for style transfer with real-time performance.",
+    link: "https://github.com/roshanbhatt420/Stylo"
+  },
    {
     name: "Semantic Screenshot Organizer",
     image: "images/irs.png",
